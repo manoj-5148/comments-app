@@ -1,0 +1,109 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 48px;
+}
+
+.comments-container {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 550px;
+}
+
+.line {
+  border: 1px solid #dee0e3;
+  width: 100%;
+  margin-top: 16px;
+}
+
+.comments-inputs {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+* {
+  font-family: 'roboto';
+}
+
+.app-heading {
+  color: #1e293b;
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.form-description {
+  color: #475569;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  order: 1;
+}
+
+.name-input {
+  font-size: 16px;
+  height: 40px;
+  border: 1px solid #cbd2d9;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  padding: 8px 0 12px 16px;
+  outline: none;
+}
+
+.comment-input {
+  font-size: 16px;
+  border: 1px solid #cbd2d9;
+  border-radius: 4px;
+  padding: 8px 0 8px 16px;
+  outline: none;
+}
+
+.add-button {
+  background-color: #0284c7;
+  color: #ffffff;
+  font-size: 14px;
+  border-radius: 4px;
+  border: none;
+  padding: 8px 16px 8px 16px;
+  margin-top: 16px;
+  min-width: 60px;
+  align-self: flex-start;
+  outline: none;
+  cursor: pointer;
+}
+
+.image {
+  width: 280px;
+  height: 200px;
+}
+
+.heading {
+  color: #475569;
+  font-size: 14px;
+  font-weight: 500;
+  margin-left: 8px;
+}
+
+.comments-count {
+  text-align: center;
+  color: #ffffff;
+  background-color: #0284c7;
+  font-size: 12px;
+  border-radius: 4px;
+  padding: 4px 8px 4px 8px;
+  margin-right: 4px;
+}
+
+.comments-list {
+  padding-left: 0;
+  margin-top: 0;
+}
